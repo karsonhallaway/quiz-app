@@ -28,6 +28,10 @@ const quizData = [{
 let currentQuestionIndex = 0;
 let score = 0;
 
+
+const nextButton = document.getElementById("next-button");
+const restartButton = document.getElementById("restart-button");
+
 function loadQuestion() {
     if (currentQuestionIndex < quizData.length) {
         const currentQuestion = quizData[currentQuestionIndex];
@@ -69,4 +73,17 @@ function selectOption(selectedIndex) {
     // load the next question (or show score if done)
     loadQuestion();
 }
+//Tip: Show function nextQuestion() 
+// change the question index and then call the load question function
+function nextQuestion() {}
+
+// Tip: show score funtion: this function should hide the quiz contianer -
+//  show the final score container
+// show message answers correct out of how many
+function showScore() {}
+
+// Tip: Show restart function: reset the index 
+// reset the score to 0
+// call the main function - loadQuestion() 
+function restartQuiz() {}
 
