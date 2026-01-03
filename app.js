@@ -70,3 +70,7 @@ function selectOption(selectedIndex) {
     loadQuestion();
 }
 
+document.addEventListener("DOMContentLoaded", () => {
+    console.log("DOM is loaded");
+    loadQuestion();
+});
