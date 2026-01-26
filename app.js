@@ -87,3 +87,6 @@ function showScore() {}
 // call the main function - loadQuestion() 
 function restartQuiz() {}
 
+function helloWorld() {
+    console.log("Hello World");
+}
